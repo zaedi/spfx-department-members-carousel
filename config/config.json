@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "department-members-carousel-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/departmentMembersCarousel/DepartmentMembersCarouselWebPart.js",
+          "manifest": "./src/webparts/departmentMembersCarousel/DepartmentMembersCarouselWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "DepartmentMembersCarouselWebPartStrings": "lib/webparts/departmentMembersCarousel/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "department-members-carousel-client-side-solution",
+    "id": "e1885760-7589-4e72-8593-ed2e4163c870",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.23.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "DepartmentMembersCarousel description"
+      },
+      "longDescription": {
+        "default": "DepartmentMembersCarousel description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "department-members-carousel Feature",
+        "description": "The feature that activates elements of the department-members-carousel solution.",
+        "id": "f65d3b44-1255-43e4-a0b9-5c262f3b5a0d",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/department-members-carousel.sppkg"
+  }
+}

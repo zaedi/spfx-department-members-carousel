@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.3",
+    "sdksVersions": {},
+    "version": "1.23.2",
+    "libraryName": "department-members-carousel",
+    "libraryId": "e1885760-7589-4e72-8593-ed2e4163c870",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "DepartmentMembersCarousel",
+    "solutionShortDescription": "DepartmentMembersCarousel description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
