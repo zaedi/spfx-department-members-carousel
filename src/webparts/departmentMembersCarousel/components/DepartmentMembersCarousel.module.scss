@@ -27,3 +27,263 @@
     }
   }
 }
+
+.memberCard {
+  width: 92px;
+  min-width: 92px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+
+  box-sizing: border-box;
+
+  padding: 4px 2px;
+
+  transition:
+    transform 160ms ease,
+    opacity 160ms ease;
+}
+
+.memberCard:hover {
+  transform: translateY(-2px);
+}
+
+.memberPhotoWrapper {
+  width: 52px;
+  height: 52px;
+
+  margin-bottom: 7px;
+
+  border-radius: 50%;
+
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+}
+
+.memberPhoto {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  display: block;
+}
+
+.memberInitials {
+  width: 52px;
+  height: 52px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  color: #ffffff;
+
+  background: #006b52;
+
+  user-select: none;
+}
+
+.memberName {
+  width: 100%;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  line-height: 16px;
+
+  color: var(--bodyText, #ffffff);
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.memberJobTitle {
+  width: 100%;
+
+  margin-top: 2px;
+
+  font-size: 10px;
+
+  line-height: 14px;
+
+  opacity: 0.65;
+
+  color: var(--bodyText, #ffffff);
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.carouselContainer {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  box-sizing: border-box;
+}
+
+.membersViewport {
+  flex: 1;
+
+  min-width: 0;
+
+  overflow: hidden;
+}
+
+.membersRow {
+  width: 100%;
+
+  display: flex;
+
+  align-items: flex-start;
+  justify-content: space-between;
+
+  gap: 8px;
+
+  overflow: hidden;
+
+  box-sizing: border-box;
+}
+
+.carouselButton {
+  width: 34px;
+  height: 34px;
+
+  min-width: 34px;
+
+  border-radius: 50%;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  background: transparent;
+
+  color: #ffffff;
+
+  font-size: 25px;
+
+  line-height: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  transition:
+    background 160ms ease,
+    border-color 160ms ease,
+    opacity 160ms ease;
+}
+
+.carouselButton:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.08);
+
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.carouselButton:disabled {
+  opacity: 0.25;
+
+  cursor: default;
+}
+
+.carouselButton:focus-visible {
+  outline: 2px solid #ffffff;
+
+  outline-offset: 2px;
+}
+
+.pagination {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+
+  margin-top: 8px;
+}
+
+.paginationDot,
+.paginationDotActive {
+  width: 7px;
+  height: 7px;
+
+  padding: 0;
+
+  border: 0;
+
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  transition:
+    transform 160ms ease,
+    opacity 160ms ease;
+}
+
+.paginationDot {
+  opacity: 0.35;
+
+  background: #ffffff;
+}
+
+.paginationDotActive {
+  opacity: 1;
+
+  background: #ffffff;
+
+  transform: scale(1.15);
+}
+
+.paginationDot:hover {
+  opacity: 0.8;
+}
+
+.paginationDot:focus-visible,
+.paginationDotActive:focus-visible {
+  outline: 2px solid #ffffff;
+
+  outline-offset: 3px;
+}
+
+.sectionTitle {
+  margin-bottom: 12px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  line-height: 20px;
+
+  color: var(--bodyText, #ffffff);
+}
+
+.statusMessage {
+  padding: 16px 4px;
+
+  font-size: 12px;
+  line-height: 18px;
+
+  color: var(--bodyText, #ffffff);
+
+  opacity: 0.75;
+}

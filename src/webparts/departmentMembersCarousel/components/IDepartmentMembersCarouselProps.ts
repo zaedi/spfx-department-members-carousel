@@ -1,6 +1,14 @@
+import { MemberService } from "../services/MemberService";
+
 export interface IDepartmentMembersCarouselProps {
+
   description: string;
-  isDarkTheme: boolean;
-  environmentMessage: string;
-  userDisplayName: string;
+
+  department: string;
+
+  backgroundColor: string;
+
+  membersPerPage: number;
+
+  memberService: MemberService;
 }
